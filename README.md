@@ -3,7 +3,7 @@
 This project predicts whether a Titanic passenger would survive or not, using ML.
 
 ## 📌 What does it do?
-- Takes passenger details like age, gender and ticket class.
+- Takes passenger details like age, gender and ticket class. 
 - Uses a trained ML model to predict survival.
 - Shows result on webpage as a simple web app.
 
