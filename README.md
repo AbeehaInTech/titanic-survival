@@ -1,6 +1,6 @@
 # 🚢 Titanic Survival Predictor
 
-This project predicts whether a Titanic passenger would survive or not, using ML.
+This project predicts whether a Titanic passenger would survive or not, using ML. 
 
 ## 📌 What does it do?
 - Takes passenger details like age, gender and ticket class.
