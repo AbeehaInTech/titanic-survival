@@ -1,4 +1,4 @@
-# 🚢 Titanic Survival Predictor
+# 🚢 Titanic Survival Predictor 
 
 This project predicts whether a Titanic passenger would survive or not, using ML. 
 
